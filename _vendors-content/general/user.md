@@ -1,4 +1,4 @@
----
+adb shell /data/app/moe.shizuku.privileged.api-5uof-TdvYU840sch2JGIeQ==/lib/arm/libshizuku.so---
 manufacturer:
     - general
 ---
